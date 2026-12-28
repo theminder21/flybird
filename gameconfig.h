@@ -58,7 +58,7 @@ const qreal  kOffScreenX   = -60.0; // 管道/奖励球移出此线即可回收
 const int    kMaxGapDelta  = 70;    // 相邻两根管道的上管高度差上限（v0.5 难度优化）
 
 // ---------- 经济 ----------
-const int    kStartCoins   = 6;     // 初始金币
+const int    kStartCoins   = 0;     // 初始金币（2026-12-28 按测试反馈：新档从 0 金币开始）
 const int    kComboStart   = 6;     // 第 6 根起每根 2 币（连过 5 根之后）
 const int    kShieldPrice  = 8;
 const int    kSlowPrice    = 5;
