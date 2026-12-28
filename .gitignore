@@ -1,0 +1,22 @@
+# Qt qmake / MinGW 构建产物
+build/
+debug/
+release/
+*.o
+moc_*.cpp
+qrc_*.cpp
+Makefile
+Makefile.Debug
+Makefile.Release
+*.exe
+*.dll
+*.pro.user
+*.pro.user.*
+
+# IDE / 系统
+.qtc_clangd/
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/images/background-day.png</file>
+        <file>assets/images/bluebird-downflap.png</file>
+        <file>assets/images/bluebird-midflap.png</file>
+        <file>assets/images/bluebird-upflap.png</file>
+        <file>assets/images/gameover.png</file>
+        <file>assets/images/pipe-green.png</file>
+        <file>assets/images/shield.png</file>
+        <file>assets/images/slow.png</file>
+        <file>assets/images/rewardball.png</file>
+        <file>assets/images/coin.png</file>
+        <file>assets/images/appicon.png</file>
+        <file>assets/audio/flap.wav</file>
+        <file>assets/audio/score.wav</file>
+        <file>assets/audio/hit.wav</file>
+        <file>assets/audio/bgm_menu.wav</file>
+        <file>assets/audio/bgm_game.wav</file>
+    </qresource>
+</RCC>
