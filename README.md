@@ -1,4 +1,4 @@
-# FlyBird · 桌面飞鸟
+﻿# FlyBird · 桌面飞鸟
 
 > 华中科技大学 网络空间安全学院 ·《软件工程与项目管理》课程项目
 
@@ -33,7 +33,7 @@
 
 ## 🎮 下载与运行
 
-在仓库的 **Releases** 页面下载 `FlyBird-v1.0-win64.zip`，解压后双击 `flyBrid.exe` 即可运行（已自带 Qt 运行库，**无需安装 Qt**）。
+在 **[Releases 页面](https://github.com/theminder21/flybird/releases/tag/v1.0)** 下载 `FlyBird-v1.0-win64.zip`（[直接下载](https://github.com/theminder21/flybird/releases/download/v1.0/FlyBird-v1.0-win64.zip)），解压后双击 `flyBrid.exe` 即可运行（已自带 Qt 运行库，**无需安装 Qt**）。
 
 - 首次运行若出现 Windows SmartScreen 提示：点击“更多信息 → 仍要运行”
 - 存档位置：`%APPDATA%\FlyBird\profile.json`，删除该文件并重启即恢复初始状态
