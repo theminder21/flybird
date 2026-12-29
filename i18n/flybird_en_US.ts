@@ -252,5 +252,9 @@
         <source>%1</source>
         <translation>%1</translation>
     </message>
+    <message>
+        <source>制作组&#10;李一叮（项目经理） · 刘海岳（OOP 架构师）&#10;刘中瑞（桌面开发） · 徐宇拓（桌面开发）&#10;杨城龙（资源设计师） · 白瑞熙（测试工程师）</source>
+        <translation>Credits&#10;李一叮 (Project Manager) · 刘海岳 (OOP Architect)&#10;刘中瑞 (Desktop Developer) · 徐宇拓 (Desktop Developer)&#10;杨城龙 (Resource Designer) · 白瑞熙 (Test Engineer)</translation>
+    </message>
 </context>
 </TS>
