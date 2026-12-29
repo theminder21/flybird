@@ -60,6 +60,14 @@ SettingsPanel::SettingsPanel(QWidget *parent)
     for (int i = 0; i < Cfg::kLevelCount; ++i)
         difficultyCombo->addItem(QString(), i);
 
+    // 制作组名单（显示在设置界面底部）
+    QLabel *creditsLabel = new QLabel(this);
+    creditsLabel->setObjectName(QStringLiteral("creditsLabel"));
+    creditsLabel->setAlignment(Qt::AlignCenter);
+    creditsLabel->setWordWrap(true);
+    creditsLabel->setFocusPolicy(Qt::NoFocus);
+    creditsLabel->setStyleSheet(QStringLiteral("font-size: 12px; color: #C3D3E3;"));
+
     QPushButton *backButton = new QPushButton(this);
     backButton->setObjectName(QStringLiteral("backButton"));
     backButton->setFocusPolicy(Qt::NoFocus);
@@ -87,6 +95,8 @@ SettingsPanel::SettingsPanel(QWidget *parent)
     layout->addWidget(mutedCheckBox);
     layout->addLayout(languageRow);
     layout->addLayout(difficultyRow);
+    layout->addSpacing(10);
+    layout->addWidget(creditsLabel);
     layout->addStretch();
     layout->addWidget(backButton);
 
@@ -146,6 +156,10 @@ void SettingsPanel::retranslateUi()
     findChild<QLabel *>(QStringLiteral("difficultyLabel"))->setText(tr("起始难度"));
     findChild<QCheckBox *>(QStringLiteral("mutedCheckBox"))->setText(tr("静音"));
     findChild<QPushButton *>(QStringLiteral("backButton"))->setText(tr("返回"));
+    findChild<QLabel *>(QStringLiteral("creditsLabel"))->setText(tr(
+        "制作组\n李一叮（项目经理） · 刘海岳（OOP 架构师）\n"
+        "刘中瑞（桌面开发） · 徐宇拓（桌面开发）\n"
+        "杨城龙（资源设计师） · 白瑞熙（测试工程师）"));
 
     QComboBox *languageCombo = findChild<QComboBox *>(QStringLiteral("languageCombo"));
     QComboBox *difficultyCombo = findChild<QComboBox *>(QStringLiteral("difficultyCombo"));
