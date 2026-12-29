@@ -1,4 +1,4 @@
-﻿# FlyBird · 桌面飞鸟
+# FlyBird · 桌面飞鸟
 
 > 华中科技大学 网络空间安全学院 ·《软件工程与项目管理》课程项目
 
@@ -32,6 +32,12 @@
 | ![帮助](screenshots/help.png) | ![设置](screenshots/settings.png) | ![游戏结束](screenshots/gameover.png) |
 
 ## 🎮 下载与运行
+
+### 安装向导版（推荐）
+
+在 **[Releases 页面](https://github.com/theminder21/flybird/releases/tag/v1.0)** 下载 **[FlyBird_Setup_v1.0.exe](https://github.com/theminder21/flybird/releases/download/v1.0/FlyBird_Setup_v1.0.exe)**，双击运行安装向导：可选择安装目录，自动创建开始菜单（及可选桌面）快捷方式，也可在“设置 → 应用” / 控制面板中卸载。安装包内置全部 Qt 运行库，并在 `docs\FlyBird 软件使用说明书.pdf` 附上使用说明书（默认装到当前用户目录，无需管理员权限）。
+
+### 免安装版
 
 在 **[Releases 页面](https://github.com/theminder21/flybird/releases/tag/v1.0)** 下载 `FlyBird-v1.0-win64.zip`（[直接下载](https://github.com/theminder21/flybird/releases/download/v1.0/FlyBird-v1.0-win64.zip)），解压后双击 `flyBrid.exe` 即可运行（已自带 Qt 运行库，**无需安装 Qt**）。
 
